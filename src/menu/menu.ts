@@ -174,10 +174,10 @@ export class Menu {
   /** Where the keys begin in a tab: below the language, so that a first press of an arrow does not change it. */
   private get firstRow() { return this.tab === 0 && !this.engine?.held ? 1 : 0; }
   private thanked = false; private pending: (() => void) | null = null;
-  /** Says a word first, once a visit. However it is closed, the cheat takes effect. */
+  /** Says a word first, once a visit. However it is closed, the cheat takes effect. Its link opens beside the game and leaves the word standing. */
   private cheat(then: () => void) {
-    if (this.thanked) { then(); this.fill(); return; } this.pending = then; const { title, text, button } = THANKS[language], d = document.createElement('div');
-    d.className = 'thanks'; d.setAttribute('role', 'alertdialog'); d.setAttribute('aria-label', title); d.innerHTML = `<div><h3>${title}</h3><p>${text}</p><button type="button" class="action">${button}</button></div>`; d.addEventListener('click', (e) => { e.stopPropagation(); this.granted(); }); this.root.append(d); d.querySelector('button')!.focus();
+    if (this.thanked) { then(); this.fill(); return; } this.pending = then; const { title, text, button, link } = THANKS[language], d = document.createElement('div');
+    d.className = 'thanks'; d.setAttribute('role', 'alertdialog'); d.setAttribute('aria-label', title); d.innerHTML = `<div><h3>${title}</h3><p>${text}</p>${link ? `<a href="${escape(link.url)}" target="_blank" rel="noopener">${escape(link.text)}</a>` : ''}<button type="button" class="action">${button}</button></div>`; d.addEventListener('click', (e) => { e.stopPropagation(); if (!(e.target as Element).closest('a')) this.granted(); }); this.root.append(d); d.querySelector('button')!.focus();
   }
   private granted() { const { pending } = this; if (!pending) return; this.thanked = true; this.pending = null; this.root.querySelector('.thanks')?.remove(); pending(); this.fill(); }
 
@@ -224,7 +224,7 @@ export class Menu {
     if (this.engine?.soundKey(code)) { k.preventDefault(); return; }
     const step = ({ ArrowUp: -1, KeyW: -1, ArrowDown: 1, KeyS: 1 } as Record<string, number>)[code] ?? 0, side = ({ ArrowLeft: -1, KeyA: -1, ArrowRight: 1, KeyD: 1 } as Record<string, number>)[code] ?? 0, press = ['Enter', 'NumpadEnter', 'Space'].includes(code), active = document.activeElement as HTMLElement | null;
     k.preventDefault();
-    if (this.pending) { if (!k.repeat && (press || code === 'Escape')) this.granted(); return; }
+    if (this.pending) { if (k.repeat) return; if (press && active?.matches('.thanks a')) active.click(); else if (press || code === 'Escape') this.granted(); return; }
     if (code === 'Escape') {
       if (k.repeat || performance.now() - this.opened < 250) return; // the same key may have opened the menu
       if (this.reading) this.read(false); else if (this.ask) this.act('keep'); else if (this.page !== 'home') this.go('home'); else if (this.quitting) this.giveUp(false); else if (this.state === 'pause') this.start(); else if (this.waiting) { this.waiting = null; this.bar(); } return;

@@ -26,7 +26,7 @@ export const CONTACT: { name: string; text: string; link?: string }[] = [
 ];
 
 /** Shown once a visit before a cheat takes effect; closing it in any way is all it asks for. */
-export const THANKS = {
-  zh: { title: '开挂成功', text: '玩得开心！喜欢的话，记得给视频一键三连。', button: '好的' },
+export const THANKS: Record<'zh' | 'en', { title: string; text: string; button: string; link?: { text: string; url: string } }> = {
+  zh: { title: '开挂成功', text: '玩得开心！喜欢的话，记得给视频一键三连，支持一下。', button: '好的', link: { text: '去 B 站支持一下', url: 'https://www.bilibili.com/video/BV1G4SszvE9q/' } },
   en: { title: 'Cheat unlocked', text: 'Have fun! If you like the game, please leave a like on my YouTube and Twitter.', button: 'OK' },
 };
