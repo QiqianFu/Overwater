@@ -1,0 +1,49 @@
+.story-reader {
+  position:fixed; inset:0; z-index:30; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1em; padding:3vh 5vw;
+  background:radial-gradient(#04161dc4,#020c11ee); color:var(--ui-paper); font:500 var(--ui-size)/1.55 var(--ui-sans); user-select:none; cursor:pointer;
+}
+.story-reader[hidden] { display:none }
+.story-reader h2 { margin:0; font:600 1.2em/1.5 var(--ui-serif); letter-spacing:.08em; color:var(--ui-gold) }
+.story-reader h2 small { margin-left:1.2em; font:500 .72em var(--ui-sans); color:var(--ui-paper); letter-spacing:.06em }
+.story-reader footer { font-size:.94em }
+.story-reader kbd { display:inline-grid; place-content:center; min-width:1.22em; padding:0 .26em; background:var(--ui-paper); color:var(--ui-ink); border-radius:.16em; font:650 .88em/1.55 var(--ui-sans) }
+
+.story-sheet {
+  box-sizing:border-box; width:min(33em,88vw); max-height:74vh; overflow:auto; padding:2.1em 2.6em; text-align:left; cursor:inherit;
+  color:#33271e; background:linear-gradient(118deg,#fbf1d4,#f1dfb6 70%,#e4cb98); box-shadow:0 .8em 2.6em #000a,inset 0 0 3em #a9763a3d;
+  font:500 1.12em/1.85 "Kaiti SC",KaiTi,STKaiti,"Noto Serif CJK SC",serif; letter-spacing:.02em; text-shadow:none;
+}
+.story-sheet p { margin:0 0 .42em; font:inherit; line-height:inherit }
+.story-sheet .aside { color:#846a4c; font:500 .84em/1.75 var(--ui-sans) }
+.story-sheet .sign { text-align:right; padding-right:1.5em }
+.story-sheet .seal { text-align:right; padding-right:1.2em; line-height:1 }
+.story-sheet .seal svg { width:3.5em; padding:.3em; border:2px solid #a5402b; border-radius:.18em; transform:rotate(-6deg); fill:#a5402b; stroke:#a5402b; stroke-width:1.2; color:#a5402b }
+.story-sheet :is([data-none],p:empty) { min-height:1em }
+/* the letter: folded in four */
+.story-sheet[data-paper="clue.dhoni"] { background:linear-gradient(90deg,#0000 49.7%,#7a4f2540 50%,#fff8 50.3%,#0000 50.8%),linear-gradient(#0000 49.6%,#7a4f2535 50%,#fff7 50.4%,#0000 51%),linear-gradient(118deg,#f3e3bb,#dcc28d); font-size:1.24em }
+/* forms of the watersports centre and of the duty office */
+.story-sheet:is([data-paper=p_log],[data-paper=p_roster]) { background:linear-gradient(#f4f1e2,#e9e3cb); font-family:var(--ui-serif); border-top:.5em solid #2b6f70 }
+.story-sheet:is([data-paper=p_log],[data-paper=p_roster]) p:not(.aside) { border-bottom:1px solid #2b6f7040 }
+/* what the owner writes, and the guest book: pencil */
+.story-sheet:is([data-paper=p_order316],[data-paper=p_tube],[data-paper=p_note9],[data-paper=p_owner_a],[data-paper=p_guestbook],[data-paper=p_binder]) p:not(.aside) { color:#44464b }
+.story-sheet:is([data-paper=p_guestbook],[data-paper=p_binder]) { border-left:1.3em solid #6d2f2b }
+/* boards, painted and written with chalk */
+.story-sheet:is([data-paper=o_board],[data-paper=o_board_after]) { background:linear-gradient(#23463f,#17312c); color:#f0f3e3; border:.5em solid #7d5636; text-align:center; font-family:var(--ui-sans) }
+.story-sheet:is([data-paper=o_board],[data-paper=o_board_after]) p:nth-child(2) { font-size:1.15em; color:#ffe0a0 }
+.story-sheet[data-paper=notes] { font-family:var(--ui-sans); font-size:1em }
+
+/* the pages of the backpack */
+.isle .grid.papers { grid-template-columns:1fr; grid-auto-rows:min-content; gap:6px }
+.isle .grid.papers button { grid-template-columns:1fr auto; grid-template-rows:auto; align-items:center; padding:11px 16px }
+.isle .grid.papers button::after { display:none }
+.isle .grid.papers button strong { font-size:16px }
+.isle main:has(.papers) { grid-template-columns:1fr 1.55fr }
+.isle aside.paper { padding:0; background:none; border:none; text-align:left; height:clamp(360px,50vh,420px) }
+.isle aside.paper .story-sheet { width:100%; max-height:none; flex:1; min-height:0; padding:20px 26px; font-size:16px; box-shadow:inset 0 0 40px #a9763a30 }
+.isle aside.paper .story-sheet[data-paper=notes] { font-size:14.5px }
+.isle aside.paper h3 { margin:.7em 0 .2em; font:600 15px/1.5 "Noto Serif CJK SC","Songti SC",serif; color:#7a4a22 }
+.isle aside.paper .turn { display:flex; justify-content:center; align-items:center; gap:18px; padding-top:9px; font-size:13px; color:var(--muted) }
+.isle aside.paper .turn button { padding:4px 12px; border:1px solid var(--line) }
+.isle aside.paper .turn button:disabled { opacity:.35 }
+.choices [data-choice].heard:not([aria-selected=true]) { color:#fffaf08f }
+.choices [data-choice].heard[aria-selected=true] { background:linear-gradient(90deg,#ded3ba,#ded3baee 83%,transparent) }

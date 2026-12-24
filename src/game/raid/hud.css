@@ -1,0 +1,75 @@
+/* The raid's part of the screen. Colours, letters and boxes as in game/ui/hud.css. */
+.raid { --size:var(--ui-size); position:fixed; inset:0; color:var(--ui-paper); font:500 var(--size)/1.5 var(--ui-sans); text-shadow:var(--ui-shadow); pointer-events:none; user-select:none; transition:opacity .35s }
+.raid.off { opacity:0 }
+.raid svg { display:block; overflow:visible }
+
+/* where the reception desk lies */
+.raid .compass { position:absolute; top:3.2%; left:50%; width:25em; margin-left:-12.5em; text-align:center; transition:opacity .3s }
+.raid.indoors .compass { opacity:0 }
+.raid .band { position:relative; height:1.75em; overflow:hidden; -webkit-mask:linear-gradient(90deg,#0000,#000 22% 78%,#0000); mask:linear-gradient(90deg,#0000,#000 22% 78%,#0000); background:var(--ui-shade) }
+.raid .band span { position:absolute; left:50%; top:0; width:3em; margin-left:-1.5em; text-align:center; font-size:.86em; line-height:2.03em; color:#dcebe6; will-change:transform }
+.raid .band span.tick { color:#dcebe666; font-size:.6em; line-height:2.9em }
+.raid .goal { position:absolute; left:50%; top:1.62em; width:9em; margin-left:-4.5em; will-change:transform }
+.raid .goal i { display:block; width:.72em; height:.72em; margin:.1em auto .12em; background:#f3c877; transform:rotate(45deg) scale(.8); box-shadow:0 0 0 1px #3b2a0c99,0 0 .8em #f3c87799 }
+.raid .goal.left i { transform:none; clip-path:polygon(0 50%,100% 0,100% 100%) } .raid .goal.right i { transform:none; clip-path:polygon(100% 50%,0 0,0 100%) }
+.raid .goal b { font-weight:600; font-size:.92em; color:var(--ui-gold); font-variant-numeric:tabular-nums }
+
+/* minutes until daybreak, at the right end of the compass; it stays while one is indoors */
+.raid .clock { position:absolute; top:3.2%; left:50%; margin-left:13em; line-height:1.62em; font-size:1.08em; font-weight:600; letter-spacing:.04em; font-variant-numeric:tabular-nums; transition:color .6s }
+.raid .clock.soon { color:#ff9d6b; animation:raid-soon 1s ease-in-out infinite alternate } @keyframes raid-soon { to { opacity:.55 } }
+
+/* aim */
+.raid .aim { position:absolute; left:50%; top:50%; width:0; height:0 }
+.raid .aim svg { position:absolute; left:-60px; top:-60px; width:120px; height:120px; filter:drop-shadow(0 0 1.5px #000b) }
+.raid .aim path, .raid .aim circle { fill:none; stroke:#fff; stroke-width:1.7; stroke-linecap:round; opacity:0; transition:opacity .12s }
+.raid .aim .dot { fill:#fff; stroke:none; opacity:.55 }
+.raid .aim.pistol .cross { opacity:.92 } .raid .aim svg { overflow:visible } .raid .aim.pistol .dot, .raid .aim.knife .dot { opacity:.95 }
+.raid .aim .lock { stroke:#ffd27d; stroke-width:2.2; transform-origin:60px 60px; transform:scale(1.55); transition:opacity .12s,transform .16s cubic-bezier(.2,.8,.2,1) }
+.raid .aim.locked .lock { opacity:1; transform:none } .raid .aim.locked .dot { fill:#ffd27d }
+.raid .aim .word { position:absolute; left:-6em; width:12em; top:2.7em; text-align:center; color:var(--ui-gold); font-size:.94em; opacity:0; transition:opacity .12s } .raid .aim.locked .word { opacity:1 }
+.raid .aim .hit { stroke-width:2.6; transform-origin:60px 60px }
+.raid .aim .hit.go { animation:raid-hit .34s ease-out } .raid .aim .hit.down { stroke:#ffc35c; stroke-width:3.6 } .raid .aim .hit.down.go { animation:raid-down .62s ease-out }
+@keyframes raid-hit { 0% { opacity:1; transform:scale(.72) } 45% { opacity:1; transform:none } 100% { opacity:0; transform:scale(1.06) } }
+@keyframes raid-down { 0% { opacity:1; transform:scale(.7) } 25% { opacity:1; transform:scale(1.22) } 70% { opacity:1; transform:scale(1.22) } 100% { opacity:0; transform:scale(1.4) } }
+
+/* what one has: a line at the very bottom, breath above it only while it matters */
+.raid .foot { position:absolute; left:50%; bottom:2.6%; transform:translateX(-50%); display:flex; flex-direction:column; align-items:center; gap:.5em }
+.raid .breath { width:13em; height:.42em; border-radius:1em; background:#0b2a31e0; overflow:hidden; opacity:0; transition:opacity .4s; box-shadow:0 0 0 1px #fff5 } .raid .breath.on { opacity:1 }
+.raid .breath i { display:block; height:100%; background:#cfeadf; transform-origin:left; border-radius:inherit } .raid .breath.tired i { background:#ff976a; animation:raid-pant .7s ease-in-out infinite alternate }
+@keyframes raid-pant { to { opacity:.55 } }
+.raid .belt { display:flex; align-items:stretch; gap:.5em; white-space:nowrap } .raid .belt > div { display:flex; align-items:center; gap:.6em } .raid .belt > :not(.ui-slot) { padding:0 .6em }
+.raid .ui-slot { min-width:6.6em; box-sizing:border-box; transition:color .15s,border-color .15s } .raid .ui-slot.none { opacity:.6 }
+.raid .belt svg { width:1.9em; height:1.35em; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linejoin:round; stroke-linecap:round; filter:drop-shadow(0 1px 1px #001013) }
+.raid .belt .pips { display:flex; gap:.2em } .raid .belt .pips i { width:.34em; height:.86em; border-radius:.12em; background:currentColor } .raid .belt .pips i.out { opacity:.25 }
+.raid .belt .charge { width:3.4em; height:.42em; overflow:hidden; background:#ffffff33 } .raid .belt .charge i { display:block; height:100%; background:currentColor; transform-origin:left; transition:transform .3s linear } .raid .belt .charge.low i { background:#ff976a }
+.raid .belt small { font-size:.9em; font-variant-numeric:tabular-nums } .raid .belt .coins { color:var(--ui-gold); font-variant-numeric:tabular-nums } .raid .belt .coins svg { width:1.3em }
+.raid .sign { padding:.1em 2.2em; color:var(--ui-foam); font-size:.94em; background:var(--ui-shade); opacity:0; transition:opacity .25s } .raid .sign.on { opacity:1 }
+
+/* what was found: B */
+.raid .bag { position:absolute; right:var(--ui-edge); top:50%; width:min(24vw,17em); padding:1em 1.3em; transform:translateY(-50%); opacity:0; transition:opacity .16s; background:linear-gradient(95deg,#082a32a3,#082a32ea 30%,#082a32da); border-right:2px solid var(--ui-gold) } .raid .bag.on { opacity:1 }
+.raid .bag h3 { margin:0 0 .5em; font:600 1.14em/1.6 var(--ui-serif); letter-spacing:.05em; color:var(--ui-gold) }
+.raid .bag div { display:flex; justify-content:space-between; padding:.34em 0; border-top:1px solid #fff3 } .raid .bag b { font-weight:600; font-variant-numeric:tabular-nums } .raid .bag p { margin:.7em 0 0; font-size:.88em; color:#c1e3d7 }
+
+/* somebody is after the player */
+.raid .hunt { position:absolute; inset:0; opacity:0; transition:opacity .5s; background:radial-gradient(ellipse at center,#0000 58%,#d9742c55 100%) } .raid .hunt.on { opacity:1; animation:raid-pulse 1.1s ease-in-out infinite alternate }
+@keyframes raid-pulse { to { opacity:.6 } }
+
+/* darkness between two places, and the words in it */
+.raid-dark { position:fixed; inset:0; z-index:1600; background:#03090c; opacity:0; visibility:visible!important; pointer-events:none; display:grid; place-content:center; justify-items:center; text-align:center; color:#f6f1e2 }
+.raid-dark > * { transition:opacity .35s; visibility:visible } .raid-dark.bare > * { opacity:0 }
+.raid-dark h1 { margin:0; font:600 clamp(34px,5.4vh,62px)/1.3 "Noto Serif CJK SC","Songti SC",serif; letter-spacing:.3em; margin-right:-.3em }
+.raid-dark i { width:5.2em; height:1.5px; margin:1.5em 0 1.4em; background:#e5b967 }
+.raid-dark p { margin:.2em 0; font-size:clamp(15px,2vh,22px); line-height:1.95; letter-spacing:.06em; color:#cfdcd6 }
+
+/* the result */
+.raid-end { width:min(620px,92vw); max-width:none; padding:0; border:none; border-radius:20px; overflow:hidden; background:#fcfaf3; color:#183e3c; font:15px/1.55 system-ui,"PingFang SC","Microsoft YaHei",sans-serif; box-shadow:0 28px 95px #0009; user-select:none; visibility:visible }
+.raid-end::backdrop { background:#03090c }
+.raid-end header { padding:30px 38px 26px; color:#fff; background:linear-gradient(110deg,#104944,#1d6966) } .raid-end.lost header { background:linear-gradient(110deg,#33302f,#5b4a40) }
+.raid-end h1 { margin:0; font:600 32px/1.35 "Noto Serif CJK SC","Songti SC",serif; letter-spacing:.16em } .raid-end header p { margin:6px 0 0; color:#d5e6df } .raid-end.lost header p { color:#e6dbd0 }
+.raid-end dl { display:grid; grid-template-columns:repeat(4,1fr); margin:0; padding:20px 38px 18px; border-bottom:1px solid #dbded0 } .raid-end dt { color:#5f746e; font-size:13px } .raid-end dd { margin:2px 0 0; font:24px/1.3 Georgia,"Songti SC",serif; font-variant-numeric:tabular-nums }
+.raid-end section { padding:18px 38px 6px } .raid-end h2 { margin:0 0 10px; font:600 17px/1.5 "Noto Serif CJK SC","Songti SC",serif; letter-spacing:.08em }
+.raid-end ul { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:0; padding:0; list-style:none } .raid-end li { display:flex; align-items:center; gap:12px; padding:6px 14px 6px 8px; border:1px solid #dbded0; border-radius:12px; background:#fffefa }
+.raid-end li img { width:66px; height:44px; object-fit:contain } .raid-end li span { flex:1 } .raid-end li b { font:20px Georgia,serif; font-variant-numeric:tabular-nums } .raid-end.lost li { background:#f3f0e8; color:#6d6a62 } .raid-end.lost li img { filter:grayscale(.7) opacity(.7) } .raid-end.lost li b { text-decoration:line-through; text-decoration-thickness:1px }
+.raid-end .none { margin:4px 0 10px; color:#5f746e } .raid-end .note { margin:14px 0 0; color:#5f746e; font-size:14px }
+.raid-end footer { display:flex; align-items:center; justify-content:space-between; padding:18px 38px 26px; color:#5f746e; font-size:13px } .raid-end footer button { padding:11px 30px; border:none; border-radius:9px; background:#145854; color:#fff; font:inherit; font-size:15px; letter-spacing:.06em; cursor:pointer } .raid-end footer button:hover { background:#24716a } .raid-end footer button:focus-visible { outline:2px solid #cc9049; outline-offset:2px }
+.raid-end kbd { font:12px system-ui; border:1px solid #dbded0; border-radius:5px; padding:2px 7px; margin-right:6px }

@@ -1,0 +1,1479 @@
+{
+ "meta": {
+  "title": "Come Ashore Early",
+  "about": "English texts of the story, with the ids of zh.json. Only texts: what happens is read from zh.json. tools/check_story.mjs checks the two against each other; names and set phrases are in docs/english.md."
+ },
+ "places": [
+  {
+   "id": "wreck",
+   "name": "The wreck"
+  },
+  {
+   "id": "hut",
+   "name": "Water sports centre"
+  },
+  {
+   "id": "beach_bar",
+   "name": "Beach bar"
+  },
+  {
+   "id": "restaurant",
+   "name": "Main restaurant"
+  },
+  {
+   "id": "restaurant_back",
+   "name": "Restaurant back door"
+  },
+  {
+   "id": "buggy",
+   "name": "Musa’s buggy"
+  },
+  {
+   "id": "lobby_bar",
+   "name": "Lobby bar"
+  },
+  {
+   "id": "shop",
+   "name": "Souvenir shop"
+  },
+  {
+   "id": "v316",
+   "name": "Water Villa 316, the ‘empty villa’"
+  },
+  {
+   "id": "v316_under",
+   "name": "Under 316"
+  },
+  {
+   "id": "v404_gate",
+   "name": "At the door of 404"
+  },
+  {
+   "id": "v404_deck",
+   "name": "Deck of 404"
+  },
+  {
+   "id": "channel",
+   "name": "The water between 316 and 404"
+  },
+  {
+   "id": "west_junction",
+   "name": "West jetty fork"
+  },
+  {
+   "id": "pitch",
+   "name": "Bench by the pitch"
+  },
+  {
+   "id": "duty_road",
+   "name": "Duty room corner"
+  },
+  {
+   "id": "duty_room",
+   "name": "Duty room"
+  },
+  {
+   "id": "lobby",
+   "name": "Lobby"
+  }
+ ],
+ "persons": [
+  {
+   "id": "ibu",
+   "name": "Ibbe",
+   "idle": [
+    "You’ll want half a size up in fins. You’ll thank me.",
+    "Jet skis are over there. Helmet’s optional. Just don’t come to me when you regret it.",
+    "Gentle current today. Good for people who can’t swim, and people who think they can.",
+    "See that heron? Nine years on the job here. Never once taken a day off."
+   ]
+  },
+  {
+   "id": "nishan",
+   "name": "Nishan",
+   "idle": [
+    "The tables by the sea have the best breeze, sir.",
+    "I am off on Wednesday afternoons. At all other times I am here.",
+    "Please call me if you would like more water."
+   ]
+  },
+  {
+   "id": "musa",
+   "name": "Old Musa",
+   "idle": [
+    "Meal buggy. No passengers.",
+    "Sun’s in your eyes at this hour. So I’m the only one who’ll drive it.",
+    "Tide’s about to turn."
+   ]
+  },
+  {
+   "id": "haris",
+   "name": "Haris",
+   "idle": [
+    "Ask Ibbe about boats, in the daytime. I’m off duty.",
+    "It’s not my pitch. I just sit here."
+   ]
+  },
+  {
+   "id": "liang",
+   "name": "Leong Pek Nian",
+   "idle": []
+  },
+  {
+   "id": "yining",
+   "name": "Leong Yee Ling",
+   "idle": [
+    "Hello."
+   ]
+  },
+  {
+   "id": "yicheng",
+   "name": "Leong Yee Cheng",
+   "idle": [
+    "Sorry, I’m waiting for a call."
+   ]
+  },
+  {
+   "id": "rafiq",
+   "name": "Rafiq",
+   "idle": []
+  },
+  {
+   "id": "zhouman",
+   "name": "Zhou Man",
+   "idle": []
+  },
+  {
+   "id": "sanjeev",
+   "name": "Sanjeev",
+   "idle": []
+  },
+  {
+   "id": "joy",
+   "name": "Joy",
+   "idle": []
+  },
+  {
+   "id": "areef",
+   "name": "Areef",
+   "idle": []
+  },
+  {
+   "id": "sunita",
+   "name": "Sunita",
+   "idle": []
+  },
+  {
+   "id": "guard1",
+   "name": "Night watchman",
+   "idle": []
+  },
+  {
+   "id": "guard2",
+   "name": "Night watchman",
+   "idle": []
+  }
+ ],
+ "steps": [
+  {
+   "id": "s1_wreck",
+   "title": "The golden ray and the wreck",
+   "note": [
+    "I found a letter at the bottom of the sea, written to a Mr Leong: the new instructor and his butler meant to act underwater while he was diving, take his watch, and make it look like an accident. It was rolled up inside a drift bottle. The paper is very old, but the cork and the wax seal are new, and the hinges of the chest had been oiled. Somebody was there not long ago.",
+    "The water sports centre is on the north beach: the hut beside the jet skis, under a sign that says Tailwind."
+   ],
+   "hint1": {
+    "lines": [
+     "Diving things? We don’t sell them and we don’t hire them. Go to Tailwind on the north beach, the water sports centre, and ask for Ibbe. He’s the loudest one there."
+    ]
+   },
+   "hint2": {
+    "text": "Go to Tailwind, the water sports centre on the north beach, talk to Ibbe, who runs it, and choose ‘Has there been an accident here lately?’"
+   }
+  },
+  {
+   "id": "s2_hut",
+   "title": "‘Has there been an accident here lately?’",
+   "note": [
+    "Seven years ago, on 17 February, Mr Leong of 316, aged seventy-one, went diving on the outer wall and did not come up. He was never found. The report says ‘missing’. The gold watch went with him.",
+    "Ibbe should have taken him down that day. The afternoon before, the butler changed it to the new man, Haris. Two tanks went out and one came back. A spare pony bottle went missing the same week.",
+    "The butler now works in the main restaurant, Tideline."
+   ],
+   "hint1": {
+    "lines": [
+     "Tideline’s the main restaurant. Everybody’s in at this hour, kitchen and floor. If it’s talk you’re after, it’s livelier over there than here."
+    ]
+   },
+   "hint2": {
+    "text": "Go to the main restaurant, Tideline, talk to every member of staff, and choose ‘I hear someone here looked after an old gentleman who had an accident?’"
+   }
+  },
+  {
+   "id": "s3_restaurant",
+   "title": "One by one",
+   "note": [
+    "The butler’s name is Nishan. He looked after Mr Leong for only sixteen days, and says he knew the man’s hand and watch better than his face: Mr Leong let nobody in, had things left at the door, and went out in a straw hat and dark glasses.",
+    "It was Nishan who changed the booking. Asked who told him to, he said, ‘A butler changes a booking because the guest wishes it.’",
+    "Last year he took ice to the owner, and says the owner reminded him of someone. He could not think whom.",
+    "Mr Leong stayed in 316. It is called the empty villa now, and the owner will not let it to anyone. I have the key."
+   ],
+   "hint1": {
+    "lines": [
+     "The water villas, eh? First time I went, I lay on the deck for half an hour just watching the fish underneath. Indoors there’s nothing much to see, honestly."
+    ]
+   },
+   "hint2": {
+    "text": "316 is at the far west of the south jetty. Go in and read the guest book on the desk; then go down the ladder off the deck, dive under the villa, and look at the third pile to the left of the ladder."
+   }
+  },
+  {
+   "id": "s4_villa",
+   "title": "The empty villa",
+   "note": [
+    "The guest book is clear enough: Mr Leong got the letter; he knew the instructor had been changed, and that he had not asked for it; and the next day he went all the same, and even wrote ‘As before’. Why did he go?",
+    "His two children had taken him to court, to have him declared unfit to manage his affairs.",
+    "Under the villa there was a new note, written to me: someone knows I have the letter, knew I would dive down here, and wants me to ask about the tank and ‘get it down carefully’. The stamp on it is the same as the one on the owner’s note on the desk.",
+    "Who is the owner?"
+   ],
+   "hint1": {
+    "lines": [
+     "The owner’s dinner? It goes on a buggy at the back door of the main restaurant every day before sunset. Old Musa takes it. Slowest driver on the island, and the only one willing to do that run."
+    ]
+   },
+   "hint2": {
+    "text": "Press T and set the time of day to Sunset, go to the back door of the main restaurant (Tideline), find the buggy parked by the signpost, talk to the driver and choose ‘(Show him the letter)’."
+   }
+  },
+  {
+   "id": "s5_sunset",
+   "title": "The meal run",
+   "note": [
+    "Old Musa wrote the letter. He says Mr Leong read it, and even told him his handwriting was ‘ugly, but there’s no harm in the heart of it’. I asked why the man still went in the water after reading it. He said: you’ll have to ask him.",
+    "The owner lives in 404. He bought the island three months before the accident. Musa has taken him his dinner for seven years: fish curry, double chilli. I asked if he had ever seen the owner. He said a driver watches the road.",
+    "The owner knows I have the letter, and has told everyone to answer me truthfully.",
+    "Next: Haris, by the pitch once it gets dark. Musa told me to ask about the tank, too."
+   ],
+   "hint1": {
+    "lines": [
+     "Haris? Ibbe’s number two at the water sports place. He’s out on the sea all day, and every evening, soon as it gets dusky, he’s sat by the pitch watching the others play."
+    ]
+   },
+   "hint2": {
+    "text": "Set the time of day to Dusk, go to the football pitch east of the staff village, and talk to Haris on the bench."
+   }
+  },
+  {
+   "id": "s6_pitch",
+   "title": "A ready-made statement",
+   "note": [
+    "Haris’s account: the boat picked Mr Leong up at the ladder of 316. He already had his hood and mask on, and Haris never got a proper look at his face. The tank was full, 200 bar; he checked it himself. Twenty minutes down, Mr Leong signalled that he had no air. Haris offered his spare regulator. Mr Leong pushed it away, turned, and went down the wall. The last Haris saw was his fins, and a golden shadow.",
+    "He has told it many times, word for word.",
+    "He has seen the owner: on a night dive under 404, the owner waved at their torches.",
+    "How does a full tank run empty in twenty minutes? I need to ask someone who knows."
+   ],
+   "hint1": {
+    "lines": [
+     "Ibbe? Once it’s dusk he’s not in that hut of his. He’s next door at Driftwood, the beach bar, over one black tea till closing. He doesn’t drink, which breaks my heart. About tanks, nobody on this island knows more."
+    ]
+   },
+   "hint2": {
+    "text": "Still at dusk, go to Driftwood, the beach bar, sit by Ibbe and choose ‘I have a few things people said. I’d like you to hear them side by side.’"
+   }
+  },
+  {
+   "id": "s7_bar",
+   "title": "Side by side",
+   "note": [
+    "Three things do not fit.",
+    "One: a full tank cannot be breathed dry in twenty minutes. Ibbe says the tank was full and the valve was shut; the valve is behind your back, and the only one who can reach it is whoever is following you.",
+    "Two: a man with no air does not push air away, and does not go down. Mr Leong had another breath with him. The missing pony bottle. Ibbe says: unless he isn’t down there.",
+    "Three: Nishan says the booking was changed because the guest wished it; the guest book says ‘I did not ask him to.’ The two of them were in it together, and the letter told the truth.",
+    "But Mr Leong knew it all beforehand, and went with air of his own. The day after, the owner took away the original booking and tank register. The owner’s notes are all in the duty room. Go at night."
+   ],
+   "hint1": {
+    "lines": [
+     "The duty room? One of those two little huts by the pitch. At night there’s a fella with a torch at the corner; if he lights you up, he’ll walk you back to the lobby, ever so politely. Go round behind the pitch fence and he can’t see you. All the staff know that. You didn’t hear it from me."
+    ]
+   },
+   "hint2": {
+    "text": "Set the time of day to Night and go east of the staff village. Stay off the main path: go round behind the pitch fence to the inner of the two huts."
+   }
+  },
+  {
+   "id": "s8_office",
+   "title": "Letters from the Owner",
+   "note": [
+    "Seven years of the owner’s notes. He arrived three months before the accident. He eats fish curry every day, double chilli. He has someone record daily whether the golden ray has come. Every year he waives Miss Leong’s room charge, and nobody is to tell her. He likes to write ‘As before.’",
+    "The day after the accident he took away the originals of the booking, the boat log and the tank register, not one word to be altered; and wrote that Haris and Nishan were to be kept on as usual: no questions, no inquiries, no transfer.",
+    "He named Nishan on the second day. Everyone knew Haris led the dive. But only four people then knew that Nishan had a hand in it: Haris, Nishan, Musa who wrote the letter, and the man who read it.",
+    "The first three are not the owner. The fourth went down off the outer wall seven years ago.",
+    "– If he did go down.",
+    "He has left the door unlocked tonight for me to read. He says: come by water."
+   ],
+   "hint1": {
+    "lines": [
+     "The Sunset Suites, at night? You won’t walk there: there’s a man standing at the west fork. Guests out that way who fancy a midnight swim go down their own ladder. What happens in the water is nobody’s business."
+    ]
+   },
+   "hint2": {
+    "text": "At night, go to the empty villa, 316, climb down the ladder off the deck, swim west across the water (about sixty metres) and come up the sea ladder of 404. Keep off the jetty: there is a torch at the west fork."
+   }
+  },
+  {
+   "id": "s9_404",
+   "title": "By water",
+   "note": [
+    "The owner is Leong Pek Nian. He is not dead.",
+    "The instructor shut off his tank underwater. He had brought a pony bottle with him; he pushed the instructor away, caught hold of the golden ray and left. That night Musa brought him back from the wreck to 404 by boat. Musa knew from the start.",
+    "He hid for seven years so that his children could never again overturn the paper that passed his factory to the workers. Next week the time runs out; he will show himself, his lawyer will file, and the two will be charged.",
+    "It was he who put the letter in the wreck, two months ago. He was waiting for an outsider nosy enough to go and hear it from those two’s own mouths. That was me."
+   ],
+   "hint1": {
+    "lines": []
+   },
+   "hint2": {
+    "text": ""
+   }
+  }
+ ],
+ "papers": [
+  {
+   "id": "clue.dhoni",
+   "title": "The letter in the drift bottle",
+   "pages": [
+    [
+     "Mr Leong,",
+     "Two people have their eye on your watch. One is the new instructor at the water sports centre, the other is your butler. They mean to do it underwater, while you are diving, and make it look like an accident.",
+     "Do not go down with that instructor.",
+     "I have tried talking them out of it. It was no use.",
+     "　　　　Someone who works on the island"
+    ]
+   ]
+  },
+  {
+   "id": "p_log",
+   "title": "Dive record pinned beside the board",
+   "pages": [
+    [
+     "17 Feb Private guided dive · outer wall",
+     "Guest: Mr Leong, 316 (own equipment)",
+     "Guide: Haris [‘Ibbe’ written first, struck through. In the margin: changed by butler, 16 Feb 16:20]",
+     "Tanks: 12 L, 200 bar ×2 Out 06:10",
+     "In 07:35 one person tanks returned ×1",
+     "Also: 1 spare pony bottle missing (since stocktake, 14 Feb)",
+     "",
+     "[This is the carbon copy, gone brittle in the sun. In the lower right corner someone has added a line in biro: original to the Owner, 18 Feb.]"
+    ]
+   ]
+  },
+  {
+   "id": "p_order316",
+   "title": "Note on the desk in 316",
+   "pages": [
+    [
+     "316 is not to be let.",
+     "To be cleaned every Wednesday by the former butler.",
+     "The west curtain is not to be opened. The guest book is not to be replaced.",
+     "As before.",
+     "　　　　[a small seal: a ray]"
+    ]
+   ]
+  },
+  {
+   "id": "p_guestbook",
+   "title": "The guest book of 316",
+   "pages": [
+    [
+     "[The first hundred pages and more are guests of past years. The paper has yellowed.]",
+     "‘You can see the sea from the bath!!! Only you can’t find a towel when you get out.’",
+     "‘Day three. Still no turtle. My husband says he saw one. I don’t believe him.’",
+     "‘The butler was very good. So were the mosquitoes, particularly to me.’"
+    ],
+    [
+     "[Every few dozen pages there is an entry in the same hand: pencil, stroke by careful stroke, dated only by month and day.]",
+     "‘1 Feb. Back again. Old Gold still knows me. Went round me three times. Better than my relations. Next year as before.’",
+     "‘9 Feb. Curry not hot enough. Took it up with the kitchen. Successful. Double from now on, as before.’",
+     "‘3 Feb. The lawyer rang: the two children have filed, to have the court find me muddled, so they can look after my factory for me. I asked him, could a muddled man book this room? Morning swim as before.’",
+     "‘11 Feb. I never use the safe. My safe takes a held breath to open.’"
+    ],
+    [
+     "‘15 Feb. In the night someone pushed a letter in at the door. Ugly handwriting. No harm in the heart of it.’",
+     "‘16 Feb. Butler says through the door that a new instructor will take me to the outer wall tomorrow. I did not ask him to change. Noted.’",
+     "‘Same day, later. Going tomorrow all the same. As before.’",
+     "",
+     "[This is the last entry. The pages after it are blank. In seven years no guest has written in this book.]"
+    ]
+   ]
+  },
+  {
+   "id": "p_tube",
+   "title": "Note in the brass tube",
+   "pages": [
+    [
+     "To the guest rummaging under other people’s houses:",
+     "This one has been empty seven years.",
+     "The man who wrote that letter is still on the island. At sunset a buggy leaves the back of the main restaurant with one dinner for the end of the jetty. Show the driver the letter.",
+     "After that, go and ask that instructor about the tank that day. Ask closely, and get it down carefully.",
+     "　　　　[a small seal: a ray]"
+    ]
+   ]
+  },
+  {
+   "id": "p_note9",
+   "title": "Note to all staff",
+   "pages": [
+    [
+     "A guest has an old letter and is asking about what happened seven years ago.",
+     "Answer what you are asked. Plainly.",
+     "　　　　[a small seal: a ray]"
+    ]
+   ]
+  },
+  {
+   "id": "p_roster",
+   "title": "Duty roster on the wall",
+   "pages": [
+    [
+     "Night patrol Post 1: the duty room corner. Post 2: the west jetty fork.",
+     "Post 2 is not to go past the fork. The Sunset Suites side is not patrolled.",
+     "– By the Owner’s wish, as before."
+    ]
+   ]
+  },
+  {
+   "id": "p_binder",
+   "title": "Ledger: Letters from the Owner (paste by date, do not tear out)",
+   "pages": [
+    [
+     "[Every sheet is in pencil, with a small seal at the foot: a ray.]",
+     "① (Seven years ago, 1 November)",
+     "From today this island has a new owner. The company is called Golden Ray.",
+     "The Owner will not appear, will not make speeches, will not inspect rooms.",
+     "404 is kept for the Owner: not to be let, not to be cleaned. If there is a matter, write a note and put it in the brass box at the door of 404. I will answer the same way.",
+     "Do as you have always done. As before."
+    ],
+    [
+     "② (18 February)",
+     "The business on the outer wall: search for three days, then stop.",
+     "The originals of that day’s booking, boat log and tank register are to come to 404 today. Not one word to be altered.",
+     "No notice to be put up. No talk of it with guests.",
+     "Haris and Nishan are to be kept on as usual. No questions, no inquiries, no transfer."
+    ],
+    [
+     "③ (19 February)",
+     "316 is not to be let from today. To be cleaned every Wednesday by the former butler. The west curtain is not to be opened. The guest book is not to be replaced.",
+     "",
+     "④ (March)",
+     "One meal a day, to the door of 404 before sunset. Set it down and go.",
+     "Fish curry, double chilli. Musa to take it. As before."
+    ],
+    [
+     "⑤ (Five years ago)",
+     "The water sports centre is to note daily whether the golden ray has come. Hand it in at the month’s end. No need to ask why.",
+     "",
+     "⑥ (One every January, in the same words)",
+     "Miss Leong comes in February. Receive her as any other guest. If she asks, say: no news.",
+     "Do not charge for her room; put ‘upgrade’ on the bill. No need to tell her. As before."
+    ],
+    [
+     "⑦ (Two months ago)",
+     "From now on, if a guest asks about the outer wall seven years ago, do not stop them.",
+     "",
+     "⑧ (This month)",
+     "The statement young Mr Leong wants the staff to sign: whoever wishes to sign may. Do not stop them, do not persuade them. Where one is signed, keep an original and send it to 404."
+    ],
+    [
+     "⑨ (Yesterday)",
+     "A guest has an old letter and is asking about what happened seven years ago.",
+     "Answer what you are asked. Plainly.",
+     "",
+     "⑩ (Today. The paste is still wet.)",
+     "The duty room is not to be locked tonight. The night patrol stands as usual.",
+     "Whoever can get to my door, I will see. Come by water."
+    ]
+   ]
+  },
+  {
+   "id": "p_owner_a",
+   "title": "New note on the brass box of 404",
+   "pages": [
+    [
+     "From today, notes will be signed. 404 to be cleaned as usual.",
+     "316 to go to that guest, free of charge.",
+     "What has been as before need not be so from now on.",
+     "　　　　Leong Pek Nian"
+    ]
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "id": "o_chest",
+   "name": "Old chest",
+   "text": [
+    "Brass corners, the wood soaked black. But the hinges are oiled, and the lid lifts at a touch."
+   ]
+  },
+  {
+   "id": "o_bottle",
+   "name": "Drift bottle",
+   "text": [
+    "A glass bottle, corked, a ring of wax round the neck. Nothing has grown on the glass, and the wax is still white.",
+    "You draw the cork and shake out a roll of paper. The paper is old, soft as cloth; it was folded many times before it was rolled, and the creases are still there."
+   ],
+   "after": [
+    "~The golden ray circles you once and makes off into deeper water. It seems to come this way every day."
+   ]
+  },
+  {
+   "id": "o_board",
+   "name": "Accident-free board",
+   "text": [
+    "TAILWIND WATER SPORTS",
+    "Days without an accident 2,550",
+    "Last one: 17 February",
+    "",
+    "The figures are in chalk, rubbed out and rewritten every day. Underneath, someone has added in small letters: ‘The only board on the island that is only allowed to go up.’"
+   ]
+  },
+  {
+   "id": "o_log",
+   "name": "Sheet pinned beside the board",
+   "text": []
+  },
+  {
+   "id": "o_hut_closed",
+   "name": "Sign on the hut door",
+   "text": [
+    "Back at sunrise. Urgent? Reception. Not urgent? Tomorrow."
+   ]
+  },
+  {
+   "id": "o_door316_locked",
+   "name": "The door of 316",
+   "text": [
+    "316 Closed to guests"
+   ]
+  },
+  {
+   "id": "o_enter316",
+   "name": "Coming in",
+   "text": [
+    "~Just like any other water villa. The bed is made very smooth. No luggage, no smell of anybody, and no dust."
+   ]
+  },
+  {
+   "id": "o_order316",
+   "name": "Note under the glass of the desk",
+   "text": []
+  },
+  {
+   "id": "o_curtain",
+   "name": "West curtain",
+   "text": [
+    "~Behind the curtain, open water. Across it, at the very end of the jetty, stands a house larger than this one. Its curtains are drawn too."
+   ]
+  },
+  {
+   "id": "o_guestbook",
+   "name": "Guest book",
+   "text": [],
+   "after": [
+    "~He read the letter. He knew the instructor had been switched. Next morning he got into that boat all the same."
+   ]
+  },
+  {
+   "id": "o_tube",
+   "name": "Brass tube on the pile",
+   "text": [
+    "As long as your hand, the thread of the cap wound with sealing tape, lashed to the pile with three turns of dive cord.",
+    "The pile is thick with weed. The tube has none at all. The cord is white."
+   ]
+  },
+  {
+   "id": "o_sign404",
+   "name": "Sign at the door",
+   "text": [
+    "Reserved for the Owner. Please do not disturb."
+   ]
+  },
+  {
+   "id": "o_deck404",
+   "name": "On the deck too soon",
+   "text": [
+    "~The curtains of the last house are drawn tight. The sign at the door says do not disturb. Better go round.",
+    "~Nobody on the deck; the tea has gone cold. I haven’t been asked, so I’ve no business up here. I’d better go."
+   ]
+  },
+  {
+   "id": "o_box404",
+   "name": "Brass box",
+   "text": [
+    "Nailed to the doorpost, with a slot for letters. The brass is polished bright."
+   ]
+  },
+  {
+   "id": "o_guard1",
+   "name": "Caught by the torch at the duty room corner",
+   "text": [
+    "Night watchman: “Evening. This side’s for staff, and the path’s bad at night. Let me walk you back to the lobby.”",
+    "~The picture dims, and you are standing at the lobby door."
+   ]
+  },
+  {
+   "id": "o_duty_locked",
+   "name": "Duty room door (too early)",
+   "text": [
+    "Locked. A notice on it says: ‘Duty room. Lost property: please call by day.’"
+   ]
+  },
+  {
+   "id": "o_duty_day",
+   "name": "Duty room door (daytime)",
+   "text": [
+    "Somebody is talking inside. Better come back at night."
+   ]
+  },
+  {
+   "id": "o_duty_door",
+   "name": "Duty room door",
+   "text": [
+    "~You reach for the lock. The door swings open a crack by itself."
+   ]
+  },
+  {
+   "id": "o_lost",
+   "name": "Lost property cabinet",
+   "text": [
+    "‘Left fins ×41, right fins ×3.’",
+    "‘One set of false teeth. Guest insists they are not his.’",
+    "‘One engagement ring, found on the beach. Owner traced. Declines to collect.’"
+   ]
+  },
+  {
+   "id": "o_roster",
+   "name": "Duty roster on the wall",
+   "text": []
+  },
+  {
+   "id": "o_binder",
+   "name": "Ledger",
+   "text": [],
+   "after": [
+    "~You look back at the door. You pushed it open to get in."
+   ]
+  },
+  {
+   "id": "o_guard2",
+   "name": "Caught by the torch at the west fork",
+   "text": [
+    "Night watchman: “That’s the Owner’s end up there, and nobody walks it at night. Let me take you back to the lobby.”",
+    "~The picture dims, and you are standing at the lobby door."
+   ]
+  },
+  {
+   "id": "o_swim",
+   "name": "In the water",
+   "text": [
+    "~The water is black. Ahead, somewhere below, there is a greenish glow.",
+    "~Up on the jetty a torch beam sweeps the water, rests a moment just ahead of you, and moves on.",
+    "~Something is circling in the light. Something big. Golden, and white underneath when it rolls.",
+    "~It passes you without stopping. It knows the way, and it knows you."
+   ]
+  },
+  {
+   "id": "o_watch",
+   "name": "The gold watch",
+   "text": [
+    "Gold case, deep blue dial. Five Chinese characters on the back: ‘Come ashore early. Ching.’"
+   ]
+  },
+  {
+   "id": "o_sign404_after",
+   "name": "New sign at the door",
+   "text": [
+    "404 Leong Pek Nian"
+   ]
+  },
+  {
+   "id": "o_owner_note",
+   "name": "New note held down on the brass box",
+   "text": []
+  },
+  {
+   "id": "o_board_after",
+   "name": "Accident-free board (after the story)",
+   "text": [
+    "Days without an accident 2,557",
+    "Last one: 17 February",
+    "Underneath, three new words in chalk: nobody was hurt."
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d_ibu_ask",
+   "option": "Has there been an accident here lately?",
+   "lines": [
+    "~You hand him the letter. Ibbe reads it very slowly. Halfway down he looks up at the sea, then bends to it again and finishes.",
+    "In all these years, just the one. Old gentleman with money. Gone. Sad business."
+   ],
+   "options": [
+    {
+     "id": "d_ibu_how",
+     "option": "How was he lost?",
+     "lines": [
+      "Outer wall, on a tank. Seven years ago, 17 February, in the morning. Two went down, one came up.",
+      "We searched three days. Our boats, the Coast Guard’s boats. Two policemen came, asked questions for a day, ate two of our dinners.",
+      "Never found him. Past the wall it’s hundreds of metres of deep. So, strictly, the report doesn’t say ‘dead’, it says ‘missing while diving’. No body, no doctor can sign. But seventy-one, open sea, seven years. Call it what you like."
+     ]
+    },
+    {
+     "id": "d_ibu_who",
+     "option": "Who took him down?",
+     "lines": [
+      "Haris. He’d been on the island two months then; now he’s my number two. He’s out on the water all day. Once it gets dusky, try the football pitch.",
+      "It should have been me. Nine years, every one of Mr Leong’s dives was with me. The afternoon before, his butler came and changed the booking. Said he’d have the new fellow.",
+      "I did wonder. An old man with fifty years’ diving, picking a lad two months in? But a guest’s booking, I don’t question.",
+      "That’s one I remember by myself. Don’t need a letter to tell me."
+     ]
+    },
+    {
+     "id": "d_ibu_watch",
+     "option": "And the watch?",
+     "lines": [
+      "Gold, deep blue face. Gone along with him. He wore it down every time, tucked inside the cuff of his wetsuit.",
+      "Your letter says somebody was after it. If they’d really got it, in seven years someone would’ve seen somebody come into money. I haven’t."
+     ]
+    },
+    {
+     "id": "d_ibu_letter",
+     "option": "Have you seen this letter before?",
+     "lines": [
+      "No. If I’d been shown this before that morning...",
+      "~He does not finish.",
+      "Have you read that sheet on the wall? Day after the accident, the owner had all that day’s originals sent over to 404. I kept a carbon and pinned it up there. Seven years, and not one person has come to look. You’re the first."
+     ]
+    },
+    {
+     "id": "d_ibu_butler",
+     "option": "Who looked after him?",
+     "lines": [
+      "He had a private butler. Your letter says so too.",
+      "The man who looked after him works in the main restaurant now, Tideline. Go and ask. Ask them one at a time. The one with the smoothest answers is your man."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d_sanjeev",
+   "option": "I hear someone here looked after an old gentleman who had an accident?",
+   "lines": [
+    "The ones who had accidents I don’t know. The living ones I’ve all fed.",
+    "That gentleman I never set eyes on, only his order slips: 316, fish curry, double chilli, leave at the door. From Penang. Nine years, never had anything else.",
+    "For the rest, ask front of house. The kitchen only deals with people while they’re alive."
+   ]
+  },
+  {
+   "id": "d_joy",
+   "option": "I hear someone here looked after an old gentleman who had an accident?",
+   "lines": [
+    "It was already ‘that old story’ when I got here. Lots of versions. In some he’s a shipping tycoon; in some he’d taken half the island.",
+    "I only know one thing for sure: he didn’t eat dessert. Nine years, not one mouthful. A person like that, you only need to hear about once.",
+    "Will you have some? Mango mousse, straight out of the fridge. Eat that and I’ll think what else there is. ... Nothing. Good mousse though, isn’t it?"
+   ]
+  },
+  {
+   "id": "d_areef",
+   "option": "I hear someone here looked after an old gentleman who had an accident?",
+   "lines": [
+    "Seven years ago? I was twelve, copying off a blackboard.",
+    "I’ve only got it second-hand. In last month’s version he had three yachts. This month it’s five. Which would you like?",
+    "If you want the real one, ask whoever’s been here longest. He’ll answer anything you ask. Only when he’s done you still don’t know what he thinks."
+   ]
+  },
+  {
+   "id": "d_sunita",
+   "option": "I hear someone here looked after an old gentleman who had an accident?",
+   "lines": [
+    "I was on another island that year.",
+    "All I know is that every Wednesday afternoon Ni– somebody isn’t on the rota, and goes off towards the water villas by himself with a bucket. The head waiter never asks. They say it’s the owner’s wish.",
+    "Who’s the owner? Five years I’ve been here and I’ve never seen him."
+   ]
+  },
+  {
+   "id": "d_nishan",
+   "option": "I hear someone here looked after an old gentleman who had an accident?",
+   "lines": [
+    "~He is folding napkins. You lay the letter by his hand. He finishes the one he is holding, presses it flat, and only then looks.",
+    "~He reads it and pushes it back, perfectly square.",
+    "I know of this matter. At the time I was his private butler, on the water villas. He stayed in 316. People now call it the ‘empty villa’."
+   ],
+   "options": [
+    {
+     "id": "d_nishan_you",
+     "option": "The butler in the letter is you?",
+     "lines": [
+      "The butler of 316 that year was me, sir.",
+      "What the letter says is what its writer meant; I will not answer for it. Ask me what I did and what I saw, and I shall tell you as it was. To say nothing would look as though there were something."
+     ]
+    },
+    {
+     "id": "d_nishan_long",
+     "option": "How long did you look after him?",
+     "lines": [
+      "Sixteen days. I was only given 316 that February. ‘Private butler’ is a title.",
+      "Mr Leong did not let anyone in to attend him. Things were left at the door. When there was a bill to sign, the door opened a little and a hand came out. Out of doors he wore a straw hat and dark glasses, and he had a beard.",
+      "To be truthful, I knew his hand and that watch better than his face. A gold watch, deep blue dial."
+     ]
+    },
+    {
+     "id": "d_nishan_day",
+     "option": "What did you do the day before?",
+     "lines": [
+      "At twenty past four in the afternoon I went to the water sports centre and changed the next day’s dive booking. It had been Ibbe. I changed it to Haris."
+     ],
+     "options": [
+      {
+       "id": "d_nishan_order",
+       "option": "Who told you to change it?",
+       "lines": [
+        "A butler changes a booking because the guest wishes it.",
+        "~Having said this, he shakes out the napkin he has just folded and folds it over again."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d_nishan_watch",
+     "option": "What became of the watch?",
+     "lines": [
+      "It went with him. That is what the report says."
+     ]
+    },
+    {
+     "id": "d_nishan_stay",
+     "option": "Why haven’t you left the island in seven years?",
+     "lines": [
+      "Why should I leave, sir? When it happened I was changing the towels at the door of 316. Three people on the jetty saw me.",
+      "The owner has treated us well. I have met him once. Last year the air conditioning at 404 failed, I took ice over, and a very thin old gentleman opened the door and said thank you.",
+      "I looked at his face for perhaps two seconds. He put me in mind of someone. I could not think whom."
+     ]
+    },
+    {
+     "id": "d_nishan_316",
+     "option": "I’d like to see 316.",
+     "lines": [
+      "The owner’s instruction: 316 is not to be let, and I clean it every Wednesday. Seven years now. I do not know why, and I have not asked.",
+      "Here is the key. There is nothing of his left but a guest book, which the owner will not have replaced.",
+      "~You receive the key to 316. Brass, on a cloth tape washed white."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d_musa",
+   "option": "(Show him the letter)",
+   "lines": [
+    "Meal buggy. No passengers. ... What’s that in your hand?",
+    "~He takes the letter, reads the first line, and laughs, briefly.",
+    "That’s my hand. Ugly, isn’t it.",
+    "Seven years ago. Fifteenth of February, at night. I pushed it in at the door of 316."
+   ],
+   "options": [
+    {
+     "id": "d_musa_wreck",
+     "option": "It was in the wreck beyond the reef. In a chest.",
+     "lines": [
+      "Only one person goes out there. Hanging on to that golden fish. Fish don’t open chests. Don’t put letters in bottles and seal them with wax, either.",
+      "Get in. Dinner’s going cold. I’ll tell you on the way.",
+      "~The buggy sets off.",
+      "Those two rode in my buggy, talking it over on the back seat. One said booking, one said valve. Took it the driver was deaf. Driver isn’t deaf. Driver just doesn’t turn round.",
+      "I tried the young one. He said, Uncle Musa, it’s only a watch, he’s got plenty.",
+      "I didn’t go to the manager. I wrote a letter."
+     ],
+     "options": [
+      {
+       "id": "d_musa_read",
+       "option": "Did he read it?",
+       "lines": [
+        "He did.",
+        "Said my writing was ugly but there was no harm in my heart."
+       ],
+       "options": [
+        {
+         "id": "d_musa_face",
+         "option": "He told you that to your face?",
+         "lines": [
+          "Driver and guest, they see each other every day."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "d_musa_why",
+       "option": "He read it. So why did he go in the water?",
+       "lines": [
+        "You’ll have to ask him.",
+        "~He says it quite casually, as of someone who has stepped out and not come back yet."
+       ]
+      },
+      {
+       "id": "d_musa_meal",
+       "option": "Who is the dinner for?",
+       "lines": [
+        "The owner. Lives in 404. Bought the island three months before it happened.",
+        "Seven years I’ve taken it. Put it down, two knocks on the doorframe, go. Fish curry, double chilli. He doesn’t eat much, but the plate always comes back clean.",
+        "The day it happened, the whole island was up on the north reef looking for a man. At dusk I brought the dinner, same as ever. Slowest run I’ve made."
+       ],
+       "options": [
+        {
+         "id": "d_musa_seen",
+         "option": "Have you ever seen him?",
+         "lines": [
+          "Driver watches the road."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "d_musa_arrive",
+       "option": "(Arriving)",
+       "lines": [
+        "~The buggy stops at the end of the jetty. Old Musa sets the tray down by the door, knocks twice on the frame, and takes a folded sheet out of the brass box.",
+        "It’s addressed to all staff. Read it. It’s about you, any road."
+       ],
+       "options": [
+        {
+         "id": "d_musa_knock",
+         "option": "(Knock)",
+         "lines": [
+          "~No answer. The light behind the curtain dims for a moment, and brightens again.",
+          "He won’t see anyone who walks up the jetty."
+         ]
+        },
+        {
+         "id": "d_musa_next",
+         "option": "How does he know I have the letter?",
+         "lines": [
+          "The owner’s business. Driver doesn’t guess.",
+          "The instructor’s name is Haris. Ibbe told you. Once it gets dusky he’s by the pitch. Ask him about the tank that day. Ask closely.",
+          "Come on. Tide’s on the ebb."
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d_haris",
+   "option": "(Show him the letter)",
+   "lines": [
+    "~He has just showered; his hair is still wet. He sits on the bench watching the football.",
+    "~He reads it through and gives the paper back. His hand is quite steady.",
+    "Whoever wrote this, why didn’t he go to the police?",
+    "I’ve seen the owner’s note: tell it plainly. So ask. If I don’t answer, it looks like I’ve got something."
+   ],
+   "options": [
+    {
+     "id": "d_haris_morning",
+     "option": "What happened that morning?",
+     "lines": [
+      "Ten past six, the boat was at the foot of the ladder at 316 to pick him up. Just getting light. He was already kitted up, hood, mask, and he had the mouthpiece in as he stepped aboard, testing the air. Whatever I said, he nodded.",
+      "Outer wall, planned twenty-five metres, forty minutes. I stayed behind and above him. That’s the rule.",
+      "Twenty minutes in, he turned and signalled: no air. I offered my spare. He pushed it away.",
+      "Pushed it away, turned round, and headed down the wall. I followed to forty metres. Couldn’t go further. Below that it’s black.",
+      "I’ve told the police this, I’ve told the insurers, and the other day I told his son. Word for word."
+     ]
+    },
+    {
+     "id": "d_haris_tank",
+     "option": "What about his tank?",
+     "lines": [
+      "Full. Two hundred bar. I checked it myself, and he looked at the gauge too.",
+      "A full tank, empty in twenty minutes. I don’t know. Maybe it was faulty. It went down with him, so there’s no checking."
+     ]
+    },
+    {
+     "id": "d_haris_facequestion",
+     "option": "Did you ever get a good look at his face?",
+     "lines": [
+      "No. I’d only been here two months; his dives were always with Ibbe. That was the first.",
+      "Start to finish, what I saw was a diving mask. Put his photograph in front of me now, I wouldn’t know him."
+     ]
+    },
+    {
+     "id": "d_haris_last",
+     "option": "What was the last thing you saw?",
+     "lines": [
+      "His fins. Going down.",
+      "And a golden shadow, passing along the foot of the wall, a big one. I put it down to my eyes. At forty metres your eyes play tricks."
+     ]
+    },
+    {
+     "id": "d_haris_you",
+     "option": "The instructor in the letter is you?",
+     "lines": [
+      "I was the only new instructor that year.",
+      "What’s in the letter is what the writer says. What I’m telling you is what I saw. Write both down."
+     ]
+    },
+    {
+     "id": "d_haris_stay",
+     "option": "Why haven’t you left in seven years?",
+     "lines": [
+      "Leave? What for? The accident report puts no blame on me. Leaving would be odd.",
+      "The owner’s decent to us. I’ve seen him, even. Taking guests on a night dive, going under 404, he was sitting out on the deck and waved at our torches.",
+      "~He shows you how the man waved."
+     ]
+    },
+    {
+     "id": "d_haris_done",
+     "option": "That’s all my questions.",
+     "lines": [
+      "Come again if anything’s unclear. I’m here every day at this time.",
+      "~He turns back to the game."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d_ibu_pair",
+   "option": "I have a few things people said. I’d like you to hear them side by side.",
+   "lines": [
+    "I’ve seen the note as well. Plainly. Sit down to say it, I’ve a bad neck.",
+    "~First. Haris says the tank was full, he checked it himself. Twenty minutes down, Mr Leong signalled: no air.",
+    "Which of these quarrels with that?"
+   ],
+   "options": [
+    {
+     "id": "d_pair1_a",
+     "option": "Nishan says it was he who changed the booking.",
+     "lines": [
+      "A booking’s got no say over how much air’s in a tank. Think again."
+     ]
+    },
+    {
+     "id": "d_pair1_b",
+     "option": "Musa says Mr Leong read the letter.",
+     "lines": [
+      "Read it or didn’t, the air in the tank’s the same. Think again."
+     ]
+    },
+    {
+     "id": "d_pair1_ok",
+     "option": "That sheet on your wall: 12 litres, 200 bar.",
+     "lines": [
+      "~Ibbe gives his teacup half a turn.",
+      "Twelve litres, two hundred bar. The outer wall’s twenty-odd metres. An old hand like him couldn’t get through that in an hour.",
+      "No air after twenty minutes, there’s only one way: tank full, valve shut.",
+      "The valve’s behind your back. You can’t reach it yourself. Only one can: whoever’s behind and above you.",
+      "... A man I trained.",
+      "~Second. Haris says: I offered him my spare, he pushed it away, and headed down the wall."
+     ],
+     "options": [
+      {
+       "id": "d_pair2_a",
+       "option": "The cook says he took double chilli in his curry.",
+       "lines": [
+        "... Are you hungry?"
+       ]
+      },
+      {
+       "id": "d_pair2_b",
+       "option": "Haris says he never got a good look at Mr Leong’s face.",
+       "lines": [
+        "Faces have nothing to do with air. Think again."
+       ]
+      },
+      {
+       "id": "d_pair2_ok",
+       "option": "The sheet on the wall: one spare pony bottle missing since 14 February.",
+       "lines": [
+        "A man with no air doesn’t push air away. A man with no air shoots up; he doesn’t go down.",
+        "Pushes it away and goes down: that’s a man with another breath in his hand.",
+        "... That little bottle. I shouted at Haris for three days, thinking he’d lost it.",
+        "I took a team along that outer wall for three days, from twenty metres down to fifty. For seven years I’ve told myself he sank somewhere we couldn’t reach.",
+        "Unless he isn’t down there.",
+        "~Third. Nishan says: a butler changes a booking because the guest wishes it."
+       ],
+       "options": [
+        {
+         "id": "d_pair3_a",
+         "option": "Haris says he has told it many times, word for word.",
+         "lines": [
+          "Knowing it by heart is no quarrel. Think again."
+         ]
+        },
+        {
+         "id": "d_pair3_b",
+         "option": "Musa says he only takes the dinner and only watches the road.",
+         "lines": [
+          "There’s never a thing wrong with what Musa says. That’s what’s wrong with him. Think again."
+         ]
+        },
+        {
+         "id": "d_pair3_ok",
+         "option": "The guest book: ‘Butler says a new instructor will take me tomorrow. I did not ask him to change. Noted.’",
+         "lines": [
+          "Then those two fixed it between them. What the letter says is true.",
+          "But Mr Leong knew the whole thing beforehand. Knew the man had been switched, knew somebody meant him harm, and went down with his own breath of air.",
+          "What was the old boy going there to do?",
+          "And the owner. The island changed hands three months before. He’s never shown his face, lives in the last house. The day after the accident he has the originals of the booking, the boat log and the tank register all sent to 404, not a word to be altered.",
+          "I thought he was afraid the insurers would come checking. Seven years, nobody’s come. Those papers are still with him.",
+          "A man holds that over two people for seven years and does nothing with it. You tell me what he’s waiting for."
+         ],
+         "options": [
+          {
+           "id": "d_ibu_office",
+           "option": "Where can I see the owner’s notes?",
+           "lines": [
+            "All in the duty room. The little hut on the far side by the pitch. The manager pastes them in a book, one by one.",
+            "Nobody’s in there at night. Door’s locked, and there’s a man standing watch at the corner. I’ve no key. You’ll think of something.",
+            "Don’t stir up Haris just yet. I won’t either. I need a night to think."
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d_liang",
+   "lines": [
+    "~The curtains are drawn back. There is a chair on the deck, and in it someone very old, very thin, sitting upright.",
+    "~He does not turn round.",
+    "You came by water. Good. Those who come by the jetty I don’t see.",
+    "Sit. The tea is cold. I don’t have many callers. I’ve lost the knack of receiving them.",
+    "~There is a watch on his wrist. Gold, with a deep blue dial."
+   ],
+   "options": [
+    {
+     "id": "d_liang_owner",
+     "option": "You’re the owner.",
+     "lines": [
+      "The island is mine. Bought three months before, through a company whose end you won’t find. I chose the name. Golden Ray.",
+      "When I chose it I thought: sooner or later somebody will guess from those two words. Seven years, not one did. Everyone must be very busy."
+     ]
+    },
+    {
+     "id": "d_liang_name",
+     "option": "You’re Leong Pek Nian.",
+     "lines": [
+      "Seven years since anyone called me that to my face. You don’t have it quite right. The ‘Pek’ wants more weight."
+     ]
+    },
+    {
+     "id": "d_liang_how",
+     "option": "How did you get away that morning?",
+     "lines": [
+      "By the time the boat reached the ladder I had my hood and mask on. The letter said it was the new instructor. I did not care for him to remember my face.",
+      "Twenty metres down, the air stopped. Two hundred bar on the gauge and not a mouthful to be had. The valve is at your back. Someone had screwed it shut.",
+      "I had made provision. Three days before, I took a pony bottle from Ibbe and hung it inside my vest. Make him my apologies.",
+      "With one hand he offered me his spare, and with the other he came for my wrist. The watch was up my sleeve; he didn’t find it. I pushed him off and went down.",
+      "At the foot of the wall Old Gold passes every day at that hour, more punctual than any ferry. I took hold of him. You have ridden him; you know how fast he is.",
+      "At the wreck I waited under the buoy till dark. Musa came with a boat and fetched me."
+     ]
+    },
+    {
+     "id": "d_liang_musa",
+     "option": "Musa knows?",
+     "lines": [
+      "From the beginning. He wrote the letter, he handled the boat, he brought the meals. For seven years he has been the only one on the island who knows who lives in 404.",
+      "Go back and think over what he told you. He did not tell you one false word."
+     ]
+    },
+    {
+     "id": "d_liang_why",
+     "option": "Why hide?",
+     "lines": [
+      "I have a son and a daughter. The year I was sixty-nine they engaged a lawyer and two doctors to have a court find me muddled, so that they could look after my factory for me. To look after meant to sell.",
+      "I moved first. I put the factory into a trust for the workers. I signed it. For my children to overturn that, they must show I was already muddled when I signed. By the rule where I come from, such a suit cannot be brought once seven years are past.",
+      "If I am about, they can march me off tomorrow to have my head examined. If I am not, they suppose that after seven full years they will inherit, and for those seven years nobody goes through the books.",
+      "So I had to stay hidden seven full years, not a day short, and while hidden I could not even go to the police: once I showed myself, all of it was for nothing. The time is up next week."
+     ]
+    },
+    {
+     "id": "d_liang_two",
+     "option": "And those two?",
+     "lines": [
+      "They think I died at the foot of the wall. They have thought so for seven years.",
+      "I have made no trouble for them. Their work went on, their wages were paid, nobody inquired into them once. They have not left, because leaving would look like a bad conscience, and because there is nothing on this island to frighten them.",
+      "The instructor once swam by below me with guests at night. I waved at his torch. He waved back. The butler brought me ice once, and looked into my face for two seconds.",
+      "The stealing of a watch I could let pass. But he shut off my air, and the other arranged the duty for him. That must be answered."
+     ]
+    },
+    {
+     "id": "d_liang_letter",
+     "option": "Why was that letter in the wreck?",
+     "lines": [
+      "I put it there. Two months ago.",
+      "My lawyer says my word and Musa’s are the word of interested parties. To nail it down one thing is wanting: what those two say, with their own mouths, to someone who has nothing to do with it. I cannot go and ask. The moment I ask, I am found out.",
+      "Old Gold goes up to anyone he sees. Seven years he has been going up to them, and not one guest has dared take hold. I thought: a person who will hang on to a fish all the way to a wreck is very likely a person who will poke into other people’s business. I rolled the letter into a bottle, sealed it with wax, put it in that chest, and waited. Paper will not keep at the bottom of the sea; a bottle will. My lawyer says this is nonsense.",
+      "I waited, and got you. The rest you know: the note under the empty villa, ‘plainly’, the unlocked door. I have been leading you along. I own to it."
+     ]
+    },
+    {
+     "id": "d_liang_watch",
+     "option": "That watch.",
+     "lines": [
+      "Her mother gave it me. There is writing on the back. See for yourself. I won’t take it off; look as it is.",
+      "~He turns his wrist over. Five Chinese characters are engraved on the back: ‘Come ashore early. Ching.’",
+      "She told me to come ashore early. I have spent seven years hiding out on the water. If she were still here she would be the first not to forgive me."
+     ]
+    },
+    {
+     "id": "d_liang_children",
+     "option": "Your daughter comes every February.",
+     "lines": [
+      "Seven times. She takes the cheapest kind of beach villa. At sunset she walks to this end of the jetty, stands a while, and goes back. I am behind the curtain.",
+      "Whether she comes to wait for news, or to wait out the seven years, I don’t know. Next week I can ask her. I am a little afraid to."
+     ]
+    },
+    {
+     "id": "d_liang_folder",
+     "option": "And now?",
+     "lines": [
+      "~He takes a waterproof folder from under the chair and sets things out on the table one by one.",
+      "The original booking. ‘Ibbe’ struck out, ‘Haris’ written in, in the butler’s hand, twenty past four in the afternoon.",
+      "The tank register. Two out, one back.",
+      "One thing more indoors: the tank I wore that day. Untouched seven years, and the gauge still shows a hundred and eighty bar. A full tank that was ‘breathed dry’.",
+      "Musa’s statement, with his thumbprint.",
+      "The statements those two signed for my son last week, the originals. Haris wrote in his own hand: ‘Tank full, checked by me.’",
+      "Two things are wanting. The letter, which you have. And you: write down what they said to you, and sign it.",
+      "The time is up on Monday. On Tuesday my lawyer files in Malé, and the police boat comes on Wednesday."
+     ],
+     "options": [
+      {
+       "id": "d_end_a",
+       "option": "Here’s the letter. I’ll write it and sign.",
+       "lines": [
+        "Good.",
+        "~You lay the letter on the table. He does not take it up at once; first he smooths it flat with his palm.",
+        "This is the finest letter Musa ever wrote in his life. The handwriting really is ugly.",
+        "Go back by the jetty. The man at the fork will not shine his torch on you. I have written him a note.",
+        "316 is yours to stay in. It has stood empty seven years. That’s enough."
+       ]
+      },
+      {
+       "id": "d_end_b",
+       "option": "The letter is yours. But let me tell them first, so they can go to the police themselves.",
+       "lines": [
+        "You want to leave them a way.",
+        "Very well. Those who go of themselves look better before a judge; my lawyer will not object. Before daybreak.",
+        "If they make for the pier: there is only one pier, and the boat is mine.",
+        "I will keep the letter for now. You can sign when you come back. 316 is yours to stay in.",
+        "~Before daybreak. The bench by the pitch. You have called them both there.",
+        "~You say: Mr Leong is alive. He is the owner in 404. Next week his lawyer files. You can go and speak first.",
+        "@haris ... Alive.",
+        "~This time his hands are not steady.",
+        "@haris I waved to him.",
+        "@nishan That hand. The hand at the door. I thought I had seen it.",
+        "@haris I shut the valve. Only three turns. I thought he’d come up, I was waiting above him; soon as I had the watch I’d have opened it again. He went down.",
+        "@nishan Sir, thank you for telling us first. I shall go and change my shirt."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d_liang_later_a",
+   "option": "(Sit down)",
+   "lines": [
+    "They have been taken away. The instructor asked only one thing: he’s alive? The butler knew my hand.",
+    "My son has opened the books. A day after the time ran out. He has always been so orderly; this once he is a day late.",
+    "My daughter says I am thin. I told her people in hiding don’t like to take seconds.",
+    "Someone knocked today who was not Musa. The first time in seven years. I had almost forgotten how to open."
+   ]
+  },
+  {
+   "id": "d_liang_later_b",
+   "option": "(Sit down)",
+   "lines": [
+    "Both went of their own accord. The lawyer says they will get off lighter for it. Let them. What I want is an answer, not their lives.",
+    "The instructor sent word by someone: he only gave the valve three turns. I know. I counted.",
+    "My son has opened the books. A day after the time ran out. He has always been so orderly; this once he is a day late.",
+    "My daughter says I am thin. I told her people in hiding don’t like to take seconds."
+   ]
+  },
+  {
+   "id": "d_ibu_after_a",
+   "option": "What about Haris?",
+   "lines": [
+    "The police boat tied up at eight in the morning. He was picking out fins for a guest. He put the fins down and asked one thing: ‘He’s alive?’ The police said yes. He sat down on the sand half the day and didn’t get up.",
+    "A man I trained. I won’t speak up for him.",
+    "The old man had a new pony bottle sent round, with a note: ‘Interest charged separately.’",
+    "I haven’t wiped the board. There was an accident that day. I’ve only added three words underneath."
+   ]
+  },
+  {
+   "id": "d_ibu_after_b",
+   "option": "What about Haris?",
+   "lines": [
+    "First boat at daybreak, to the police station on the atoll. Went of his own accord; I saw him to the pier. Before he left he took that sheet off the wall, folded it, and took it with him.",
+    "He said to me, ‘I only gave the valve three turns.’ I said, one turn’s turning it. He said he knew.",
+    "The old man had a new pony bottle sent round, with a note: ‘Interest charged separately.’",
+    "I haven’t wiped the board. There was an accident that day. I’ve only added three words underneath."
+   ]
+  },
+  {
+   "id": "d_areef_after_a",
+   "option": "What about Nishan?",
+   "lines": [
+    "Nishan was folding napkins when they called him away. He finished the one in his hand before he stood up.",
+    "The police told him who the owner was. All he said was, ‘I thought I had seen that hand.’"
+   ]
+  },
+  {
+   "id": "d_areef_after_b",
+   "option": "What about Nishan?",
+   "lines": [
+    "Nishan left yesterday morning, in his best shirt, carrying his own case.",
+    "He asked me to tell you: no need to return the key to 316. Also, he had polished all forty forks."
+   ]
+  },
+  {
+   "id": "d_musa_after",
+   "option": "You knew all along.",
+   "lines": [
+    "Nothing I told you was false. Some of it I told sparingly.",
+    "Seven years, two knocks on the doorframe every day. One knock back from inside means ‘received’. The day you knocked, the light dimmed: that was him coming to stand behind the door.",
+    "The ugly handwriting: he still brings it up.",
+    "Getting in? There’s two dinners on the tray today. His daughter takes chilli too."
+   ]
+  },
+  {
+   "id": "d_yining_after",
+   "option": "You stayed on.",
+   "lines": [
+    "~The sign on the door of 404 has been changed; it bears only the owner’s name. Two chairs stand side by side on the deck.",
+    "I came every year hoping there would be a year when I needn’t. Now I don’t know whether I ought to come next year.",
+    "That year he stopped his heart medicine, and in the middle of the night took a tank into the water alone, and didn’t come up till daylight. What happened after was the very thing we were afraid of when we filed. It’s also true that my brother wanted to sell the factory. Both things are true.",
+    "He hasn’t asked me yet which one I was. I haven’t said yet. We’re having tea first."
+   ]
+  },
+  {
+   "id": "d_rafiq_after",
+   "option": "What became of the Leong son?",
+   "lines": [
+    "Left on the first boat. Before he went he sat here an hour, didn’t order a thing, made four phone calls.",
+    "On the last one he said just one thing: ‘One day late?’ Then he tore up a stack of signed papers. Very neatly.",
+    "So the owner was the four o’clock lime soda. Nine years I took it to his door, then seven years I watched curry go to the door of 404. Same man. Call myself a bartender."
+   ]
+  },
+  {
+   "id": "d_zhouman_after",
+   "option": "Have you heard?",
+   "lines": [
+    "I’ve heard! The whole island’s on about it. The owner’s that old gentleman, can you believe it? Gave me chills.",
+    "No wonder he drew pencils. He always wrote in the guest book in pencil, didn’t he? Why did I never twig?"
+   ]
+  },
+  {
+   "id": "d_yicheng",
+   "option": "Are you Mr Leong’s family?",
+   "lines": [
+    "My father. It will be seven years next week. By the rule where we come from, a man must be missing seven full years before a court will accept that he is gone. I’ve come to ask some of the staff to sign a statement of how things stood.",
+    "Seven years, not one screw in the factory could be moved, and I wasn’t allowed to see the books. Over two hundred people’s wages: some months I paid them out of my own pocket. You don’t believe it? Many don’t.",
+    "A buyer? There is one. He’s waited seven years, so I’d call him serious.",
+    "You ask whether I grieve. The first year, I did. After that I was tired."
+   ]
+  },
+  {
+   "id": "d_yining",
+   "option": "Do you come every year?",
+   "lines": [
+    "Every February. My brother doesn’t know; please don’t tell him.",
+    "I don’t do anything much. At sunset I walk out to that end of the jetty and stand a while. The light is always on in the last house. I don’t know who lives there, so I pretend someone is watching the sea for me.",
+    "He dived all his life, and always carried a spare little bottle of his own, because instructors, he said, couldn’t be relied on. So when they said he ran out of air and sank, for the first two years I didn’t believe it.",
+    "Then I did. One has to believe something.",
+    "What are you drinking? I’ll have a lime soda, no sugar. I got that from him."
+   ]
+  },
+  {
+   "id": "d_rafiq_owner",
+   "option": "What sort of man is the owner?",
+   "lines": [
+    "Nobody’s seen him. Some say a prince from the Middle East, some say a fund in Singapore. My money’s on the fund. Only a fund would go seven years without changing the menu.",
+    "Never saw Mr Leong either, only took his order: 316, four o’clock sharp, lime soda, no sugar, leave at the door. Nine years. Now his daughter comes every February and orders the same.",
+    "That young lady’s bill says ‘upgrade’ every single year. I’ve never seen anything upgraded; she always has the cheapest beach villa. Must be a fault in the system. Faults in the system aren’t usually so kind."
+   ]
+  },
+  {
+   "id": "d_zhouman_owner",
+   "option": "Have you ever seen the owner?",
+   "lines": [
+    "Nope. Two years I’ve been here, all I know is he doesn’t buy anything.",
+    "Except one stocktake we were a dozen pencils short, and the book said ‘drawn by the Owner’. A big boss, using pencils. Funny, eh?"
+   ]
+  }
+ ],
+ "ui": {
+  "say": "{name}: “{line}”",
+  "greet": "Say hello",
+  "talk": "Talk",
+  "leave": "Leave",
+  "quiet": "Not now",
+  "listen": "Listen to him",
+  "next": "E next Backspace leave",
+  "ride.help": "E talk Space get out V view",
+  "ride.next": "E next Space get out V view",
+  "menu.drink": "Ask for the drinks list",
+  "menu.food": "Order food",
+  "menu.shop": "Browse Cowrie",
+  "tab": "Clues",
+  "notes": "Case notes",
+  "notes.mine": "My notes",
+  "notes.text": "What I have written down, in order.",
+  "notes.none": "Nothing written down yet.",
+  "added": "Added to your notes",
+  "paper.added": "Added to clues",
+  "tab.empty": "No clues yet.",
+  "tab.kept": "Clues are kept for good and take no space.",
+  "category": "Clue",
+  "page": "{n} / {of}",
+  "reader.next": "turn over",
+  "reader.back": "turn back",
+  "reader.close": "put down",
+  "bench": "Bench",
+  "pull": "Draw the curtain",
+  "golden": " He has a name. Someone has called him by it for sixteen years: Old Gold.",
+  "use.o_board": "Read the accident board",
+  "use.o_board_after": "Read the accident board",
+  "use.o_log": "Read the pinned sheet",
+  "use.o_hut_closed": "Read the sign on the door",
+  "use.o_door316_locked": "Read the small sign",
+  "use.o_order316": "Read the note under the glass",
+  "use.o_curtain": "Open the west curtain",
+  "use.o_guestbook": "Leaf through the guest book",
+  "use.o_tube": "Unscrew the brass tube",
+  "use.o_sign404": "Read the sign at the door",
+  "use.o_box404": "Look at the brass box",
+  "use.o_owner_note": "Read the new note",
+  "use.o_duty_locked": "Try the door",
+  "use.o_duty_day": "Try the door",
+  "use.o_duty_door": "Try the door",
+  "use.o_lost": "Look in lost property",
+  "use.o_roster": "Read the duty roster",
+  "use.o_binder": "Open the ledger",
+  "use.o_watch": "Look at his watch",
+  "seal": "[a small seal: a ray]",
+  "face.board": "TAILWIND WATER SPORTS\nDays without an accident 2,550\nLast one 17 February\nThe only board on the island that is only allowed to go up.",
+  "face.board_after": "TAILWIND WATER SPORTS\nDays without an accident 2,557\nLast one 17 February\nNobody was hurt.",
+  "face.office": "Duty Room\nLost property: please call by day",
+  "face.404": "404\nReserved for the Owner. Please do not disturb.",
+  "face.note": "The duty room is unlocked tonight.\nThe night patrol stands as usual.\nWhoever can get to my door, I will see.\nCome by water.",
+  "face.guest": "Guest Book\nThree One Six",
+  "face.file": "Lost Property Register",
+  "face.orders": "Letters from the Owner\nPaste by date. Do not tear out.",
+  "face.roster": "NIGHT DUTY ROSTER\nPost 1: the duty room corner.\nPost 2: the west jetty fork.\nPost 2 is not to go past the fork. The Sunset Suites side is not patrolled.\n– By the Owner’s wish, as before.",
+  "use.o_sign404_after": "Read the sign at the door",
+  "face.404_after": "404\nLeong Pek Nian"
+ }
+}

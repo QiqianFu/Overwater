@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width" />
+<title>海上度假村</title>
+<meta name="description" content="第一人称 3D 海岛开放世界游戏，用 WebGPU 在桌面浏览器里实时绘制。可以在海岛上散步、游泳潜水、钓鱼、开电瓶车、骑水上摩托，在吧台点酒，夜里还有潜行寻宝玩法。写实的热带沙滩、水屋和海浪，有正午、落日、暮色和夜晚四个时段。" />
+<link rel="icon" href="data:," />
+<style>
+html,body{margin:0;height:100%;background:#0b1a22;overflow:hidden}
+canvas{display:block}
+#hud{position:fixed;top:12px;left:12px;margin:0;padding:8px 10px;color:#fff;background:#0008;font:12px/1.5 ui-monospace,monospace;white-space:pre;pointer-events:none}
+#poster{position:fixed;inset:0;z-index:20;background:#6f9fb0 center/auto 100% no-repeat;transition:opacity 1.4s ease}
+#cover{position:fixed;inset:0;z-index:10;display:grid;place-content:center;gap:14px;text-align:center;color:#eaf6f4;background:linear-gradient(#0d3b46,#0b1a22);font:clamp(15px,1.7vh,26px)/1.6 system-ui,sans-serif;transition:opacity .9s}
+#cover b{font:600 3em/1.2 "Songti SC","Noto Serif CJK SC",serif;letter-spacing:.3em;margin-right:-.3em}
+#cover i{width:17em;height:2px;margin:6px auto 0;border-radius:2px;background:#ffffff24;overflow:hidden}
+#cover i::after{content:"";display:block;height:100%;width:var(--done,4%);background:#ffdc96;transition:width .3s}
+html[lang=en] #cover b{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;letter-spacing:.14em;margin-right:-.14em}
+#cover.bad span{max-width:32em;line-height:1.9}#cover.bad i{display:none}
+</style>
+</head>
+<body><div id="cover"><b>海上度假村</b><span>正在靠近小岛…</span><i></i></div><div id="poster"></div>
+<script>
+// the language, before anything is loaded (src/world/language.ts): ?lang=, else the setting, else the browser; test pages are Chinese
+(function(){var q=new URLSearchParams(location.search),m=q.get('menu'),l=q.get('lang'),d=document.documentElement,s=null;
+try{s=JSON.parse(localStorage.getItem('maldives.settings')||'{}').language}catch(e){}
+if(l!=='zh'&&l!=='en'){var test=m==='0'||(m!=='1'&&['view','bench','mode','demo','life','fps','tier','sound'].some(function(k){return q.has(k)}));l=s==='zh'||s==='en'?s:test||m==='1'||/^zh\b/i.test(navigator.language)?'zh':'en'}
+d.dataset.lang=l;if(l==='en'){d.lang='en';document.title='Overwater';var c=document.getElementById('cover');c.querySelector('b').textContent='Overwater';c.querySelector('span').textContent='Heading for the island…'}})();
+// the picture of the start page, before anything else is loaded: the beach at the time of day that is set
+(function(){var q=new URLSearchParams(location.search),m=q.get('menu'),p=document.getElementById('poster'),back=null,t='noon';
+if(m==='0'||(m!=='1'&&['view','bench','mode','demo','life','fps','tier','sound'].some(function(k){return q.has(k)})))document.documentElement.dataset.straight='1';
+try{back=JSON.parse(sessionStorage.getItem('maldives.resume'))}catch(e){}
+if(document.documentElement.dataset.straight||(back&&!back.title)){p.remove();return}
+try{t=JSON.parse(localStorage.getItem('maldives.settings')||'{}').time||t}catch(e){}t=(back&&back.time)||q.get('time')||t;if(!/^(noon|sunset|dusk|night)$/.test(t))t='noon';p.style.backgroundImage='url(menu/'+t+'.webp)'})()
+</script>
+<pre id="hud" style="display:none"></pre><script type="module" src="/src/menu/boot.ts"></script></body>
+</html>

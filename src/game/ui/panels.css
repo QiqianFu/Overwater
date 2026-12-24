@@ -1,0 +1,22 @@
+.catch-log {
+  position:fixed; inset:0; z-index:1000; background:#061f2bef; color:var(--ui-paper);
+  font:500 var(--ui-size)/1.6 var(--ui-sans); overflow:auto; overscroll-behavior:contain;
+  padding:0 max(5vw, 50vw - 48em) 6vh;
+}
+.catch-log header { display:flex; align-items:center; gap:2em; position:sticky; top:0; z-index:1; background:#082831; padding:4vh 1.5em 2vh; border-bottom:1px solid var(--ui-gold) }
+.catch-log h1 { font:600 1.8em/1.35 var(--ui-serif); margin:0; letter-spacing:.12em }
+.catch-log header span { margin-left:auto }
+.catch-log kbd { font:inherit; border:1px solid #fff7; border-radius:2px; padding:.08em .48em }
+.catch-log main { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:#446066 }
+.catch-log section { text-align:center; background:#11353f; padding:1.25em; font-size:.91em; scroll-margin-top:15vh }
+.catch-log img { display:block; width:95%; height:6em; margin:0 auto .7em; object-fit:contain; filter:drop-shadow(0 3px 6px #0006) }
+.catch-log .unknown { color:#b4cbc7; background:#0a2b35 }
+.catch-log .unknown img { filter:brightness(0) opacity(.5) }
+.catch-log strong { display:block; font:600 1.26em/1.6 var(--ui-serif); letter-spacing:.1em }
+.catch-log p { color:var(--ui-gold) }
+.catch-log small { font-size:.94em; color:#c4dad7 }
+.catch-log [aria-current] { outline:2px solid var(--ui-gold); outline-offset:-2px; background:#15494f }
+
+/* Keep the results on the same scale as the journal, independently of the raid HUD. */
+dialog.raid-end { zoom:clamp(.9,calc(var(--ui-size) / 16px),min(1.85,100vh / 660px)); border-radius:0; border-top:2px solid var(--ui-gold) }
+dialog.raid-end :is(li,button,kbd) { border-radius:2px }

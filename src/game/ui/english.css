@@ -1,0 +1,30 @@
+/* English (html[lang=en], see src/world/language.ts): the serif faces above are Chinese ones, whose Latin letters are
+   poor, and the wide spacing that suits Chinese characters pulls English words apart. Only faces of the system. */
+html[lang=en] {
+  --ui-sans:system-ui,"Segoe UI",Roboto,"Noto Sans",sans-serif;
+  --ui-serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Noto Serif",Georgia,serif;
+}
+html[lang=en] #menu { --serif:var(--ui-serif) }
+html[lang=en] :is(.isle h1,.isle h2,.isle aside.paper h3,.raid-dark h1,.raid-end h1,.raid-end h2,#menu .thanks h3) { font-family:var(--ui-serif); letter-spacing:.03em }
+html[lang=en] .raid-dark h1 { margin-right:0 }
+html[lang=en] :is(#menu h1,#menu .sheet h2) { letter-spacing:.03em }
+html[lang=en] #menu .sub { letter-spacing:.03em }
+html[lang=en] #menu .home nav button { letter-spacing:.04em }
+html[lang=en] :is(.dialogue,.dialogue span,.guide header,.choices h3,.catch-log h1,.catch-log strong,.story-reader h2) { letter-spacing:.015em }
+/* letters and notes: a slanted old-style face stands for the hand-writing */
+html[lang=en] .story-sheet { font-family:var(--ui-serif); font-size:1.05em; line-height:1.6; letter-spacing:0 }
+html[lang=en] .story-sheet p:not(.aside) { font-style:italic }
+html[lang=en] .story-sheet[data-paper="clue.dhoni"] { font-size:1.14em }
+html[lang=en] .story-sheet:is([data-paper=p_log],[data-paper=p_roster],[data-paper=o_board],[data-paper=o_board_after],[data-paper=notes]) p { font-style:normal }
+html[lang=en] .story-sheet[data-paper=notes] { font-family:var(--ui-sans) }
+html[lang=en] .isle aside.paper .story-sheet { font-size:15.5px }
+html[lang=en] .isle aside.paper .story-sheet[data-paper=notes] { font-size:14px }
+/* the longer line under the name would run under the open panel */
+html[lang=en] #menu.title:is(.at-settings,.at-contact) .sub { visibility:hidden }
+/* names in the bag and the shop are longer: more room beside the picture, closer lines, clear of the "Have 5" in the corner */
+html[lang=en] .isle .grid:not(.papers) button { grid-template-columns:40% 1fr }
+html[lang=en] .isle .grid:not(.papers) button strong { font-size:14px; line-height:1.25; letter-spacing:0 }
+html[lang=en] html[lang=en] .isle .grid:not(.papers) button:has(span:not(:empty)) strong { padding-top:14px }
+/* answers are longer: a wider list, and tall enough that no row is cut in half */
+html[lang=en] .choices { width:min(29vw,26em); padding-inline:1em }
+html[lang=en] .choices > div:first-of-type { max-height:42vh }
